@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab1MobileCard</string>
+    <string name="first_name">Андрей</string>
+    <string name="last_name">Семенов</string>
+    <string name="group">Б23-191-1з</string>
+    <string name="title">Студент</string>
+    <string name="email">ruforwardfx@gmail.com</string>
+    <string name="phone">+79512048228</string>
+    <string name="telegram">@redvirion</string>
+    <string name="contact_info">Контактная информация</string>
+    <string name="email_label">Эл. почта:</string>
+    <string name="phone_label">Телефон:</string>
+    <string name="telegram_label">Телеграм:</string>
+</resources>
